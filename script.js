@@ -104,10 +104,10 @@ function featuredCard(g) {
     '<div class="art" style="' + artStyle(g) + '"></div>' +
     '<div class="shade"></div>' +
     '<div class="body">' +
-      '<span class="tag">Featured · ' + esc(g.category) + '</span>' +
+      '<span class="tag">HOT PICK · ' + esc(g.category) + '</span>' +
       '<h2>' + esc(g.title) + '</h2>' +
       '<p>' + esc(g.tagline) + '</p>' +
-      '<span class="play">Play now</span>' +
+      '<span class="play">Let’s play <b aria-hidden="true">↗</b></span>' +
     '</div></a>';
 }
 
