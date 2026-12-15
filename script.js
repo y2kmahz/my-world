@@ -12,7 +12,7 @@ const GAMES = [
     featured: true,
     soon: false,
     url: "https://y2kmahz.github.io/the-quiet-garden/",
-    image: "",
+    image: "./images/quiet-garden.jpg",
     palette: ["#d6ecc4", "#3f7d65", "#10201c"]
   },
   {
@@ -23,7 +23,7 @@ const GAMES = [
     featured: true,
     soon: false,
     url: "https://y2kmahz.github.io/tormentlab/",
-    image: "",
+    image: "./images/torturelab.jpg",
     palette: ["#be3c30", "#4a1a1b", "#0b0808"]
   },
   {
@@ -85,7 +85,7 @@ function esc(text) {
 
 function artStyle(game) {
   if (game.image) {
-    return "background-image:url('" + encodeURI(game.image) + "')";
+    return "background-image:url('" + encodeURI(game.image) + "');background-size:cover;background-position:center;";
   }
 
   const [hi, mid, deep] = game.palette;
