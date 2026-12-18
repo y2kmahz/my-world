@@ -7,7 +7,7 @@ const GAMES = [
 
   { id:"grave-shift", title:"Grave Shift", category:"Horror", tagline:"Stack the dead, keep your nerve, and put your name on the leaderboard. 18+.", featured:true, soon:false, url:"https://y2kmahz.github.io/Grave-Shift/", image:"./images/grave-shift.jpg", palette:["#ff3d8b","#4a1f45","#07030f"] },
 
-  { id:"limit-rush", title:"Limit Rush", category:"Arcade", tagline:"Push your limits. How far can you go?", featured:true, soon:false, url:"https://y2kmahz.github.io/limit-rush/", image:"./images/limit-rush.jpg"", palette:["#c7f36b","#426b3b","#101311"] },
+  { id:"limit-rush", title:"Limit Rush", category:"Arcade", tagline:"Push your limits. How far can you go?", featured:true, soon:false, url:"https://y2kmahz.github.io/limit-rush/", image:"./images/limit-rush.jpg", palette:["#c7f36b","#426b3b","#101311"] },
 
   { id:"soon-adventure", title:"Coming soon", category:"Adventure", tagline:"A new world to explore is on its way.", featured:false, soon:true, url:"", image:"", palette:["#f0b86e","#2d6a72","#12171a"] },
   { id:"soon-puzzle", title:"Coming soon", category:"Puzzle", tagline:"A thoughtful puzzle experience is on its way.", featured:false, soon:true, url:"", image:"", palette:["#a796ec","#3a3a7a","#0f0e1a"] },
