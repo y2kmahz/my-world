@@ -8,7 +8,7 @@ const GAMES = [
 
  { id:"limit-rush", title:"Limit Rush", category:"Arcade", tagline:"Push your limits. How far can you go?", featured:true, soon:false, url:"https://y2kmahz.github.io/limit-rush/", image:"./images/limit-rush.jpg", palette:["#c7f36b","#426b3b","#101311"] },
 
-{ id:"moonlit-keys", title:"Moonlit Keys", category:"Music", tagline:"Play piano under the stars, or follow falling notes while a band plays along. No pressure.", featured:true, soon:false, url:"https://y2kmahz.github.io/moonlit-keys/", image:"", palette:["#f6c86a","#4a2390","#080c22"] },
+{ id:"moonlit-keys", title:"Moonlit Keys", category:"Music", tagline:"Play piano under the stars, or follow falling notes while a band plays along. No pressure.", featured:true, soon:false, url:"https://y2kmahz.github.io/moonlit-keys/", image:"./images/moonlit-keys.jpg", palette:["#f6c86a","#4a2390","#080c22"] },
   
   { id:"the-quiet-garden", title:"The Quiet Garden", category:"Relaxing", tagline:"Tend a slow, ambient garden at your own pace. No timers, no pressure.", featured:true, soon:false, url:"https://y2kmahz.github.io/the-quiet-garden/", image:"./images/quiet-garden.jpg", palette:["#d6ecc4","#3f7d65","#10201c"] },
   
